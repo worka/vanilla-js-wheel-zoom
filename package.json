@@ -8,7 +8,7 @@
         "@rollup/plugin-babel": "^6.1.0",
         "prettier": "3.8.1",
         "rollup": "^4.59.0",
-        "terser": "^5.46.0"
+        "terser": "^5.51.3"
     },
     "scripts": {
         "build": "yarn rollup && yarn prettier && yarn minify",
